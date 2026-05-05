@@ -13,7 +13,7 @@ hasil = saldo - tarik
 if st.button("cek hasil"):
     if hasil >=30000 :
        st.success(f"saldo aman kok lek:, Rp{hasil:,}")
-    elif hasil >=10000 :
+    elif hasil >10000 :
        st.warning(f"duh saldo kau sisa dikit:, Rp{hasil:,}")
     else:
        st.error(f"abis saldo kau")
